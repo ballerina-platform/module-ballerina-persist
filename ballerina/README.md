@@ -9,7 +9,7 @@ The `persist` tools provides the following functionalities,
 4. Push persistence schema to the data store (only for supported data sources)
 5. Migration support for supported data stores (experimental feature)
 
-To expose the tables of a database as a REST or GraphQL API without writing a service, generate a data service with `bal persist`: see `ballerina/tool.persist` and `ballerina/dataservice`.
+To expose the tables of a database as a REST or GraphQL API without writing a service, generate a data service with `bal persist`: see [`ballerina/tool.persist`](https://central.ballerina.io/ballerina/tool.persist/latest) and [`ballerina/dataservice`](https://central.ballerina.io/ballerina/dataservice/latest).
 
 ### Data model definitions
 
